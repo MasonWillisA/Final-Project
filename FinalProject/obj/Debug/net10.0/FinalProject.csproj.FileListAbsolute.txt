@@ -1,0 +1,14 @@
+/Users/masonwillis/Final Project/FinalProject/obj/Debug/net10.0/FinalProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/masonwillis/Final Project/FinalProject/obj/Debug/net10.0/FinalProject.AssemblyInfoInputs.cache
+/Users/masonwillis/Final Project/FinalProject/obj/Debug/net10.0/FinalProject.AssemblyInfo.cs
+/Users/masonwillis/Final Project/FinalProject/obj/Debug/net10.0/FinalProject.csproj.CoreCompileInputs.cache
+/Users/masonwillis/Final Project/FinalProject/bin/Debug/net10.0/FinalProject
+/Users/masonwillis/Final Project/FinalProject/bin/Debug/net10.0/FinalProject.deps.json
+/Users/masonwillis/Final Project/FinalProject/bin/Debug/net10.0/FinalProject.runtimeconfig.json
+/Users/masonwillis/Final Project/FinalProject/bin/Debug/net10.0/FinalProject.dll
+/Users/masonwillis/Final Project/FinalProject/bin/Debug/net10.0/FinalProject.pdb
+/Users/masonwillis/Final Project/FinalProject/obj/Debug/net10.0/FinalProject.dll
+/Users/masonwillis/Final Project/FinalProject/obj/Debug/net10.0/refint/FinalProject.dll
+/Users/masonwillis/Final Project/FinalProject/obj/Debug/net10.0/FinalProject.pdb
+/Users/masonwillis/Final Project/FinalProject/obj/Debug/net10.0/FinalProject.genruntimeconfig.cache
+/Users/masonwillis/Final Project/FinalProject/obj/Debug/net10.0/ref/FinalProject.dll
